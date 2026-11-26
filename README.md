@@ -54,6 +54,8 @@ uncertainty = 1 - probs.max(-1).values                             # softmax res
 
 TS = temperature scaling. ECE, AURC and CP-AUROC are in %.
 
+ImageNetV2 is the default because anyone can download it. To run on the (in-distribution) ImageNet validation set instead, set `DATASET = "imagenet-val"` in the first cell. This needs a Hugging Face account that has accepted the [ImageNet terms](https://huggingface.co/datasets/ILSVRC/imagenet-1k).
+
 ---
 
 ## Reproducing the paper
