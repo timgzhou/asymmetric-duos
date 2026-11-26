@@ -1,0 +1,7 @@
+training:
+  batch_size: 16
+  num_epochs_lp: 8
+  num_epochs_ff: 16
+  num_workers: 8
+  warmup_epochs: 4
+  grace_period: 10

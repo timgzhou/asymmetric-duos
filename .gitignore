@@ -28,7 +28,6 @@ z-Data
 z-ray_results
 
 checkpoints
-configs
 z-logs
 y-prediction
 evaluation/*.csv
